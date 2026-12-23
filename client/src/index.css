@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #080808;
+  background: #FFFFFF;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --color-background: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-sidebar: #080808;
+  --color-text: #080808;
+  --color-muted: #777777;
+  --color-border: #E7DDBD;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #A98721;
+  --color-gold-soft: #F7F1DB;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  color: #F3F0E7;
+  background: #100F0D;
+  --color-background: #100F0D;
+  --color-surface: #191815;
+  --color-sidebar: #0B0A08;
+  --color-text: #F3F0E7;
+  --color-muted: #B7B1A3;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #E5C65D;
+  --color-gold-soft: #302A1A;
+  --color-surface-raised: #201E19;
+  --color-surface-soft: #252219;
+  --color-border-strong: #51472D;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-background);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #D4AF37;
+  color: #080808;
+}

@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "customer": {
+    "customerId": "CUS-9001",
+    "fullName": "Synthetic Customer",
+    "contactNumber": "09000000001",
+    "address": "Synthetic address",
+    "registeredAt": "2026-12-20T00:00:00.000Z"
+  },
+  "order": {
+    "orderId": "BT-9001",
+    "queueNumber": "Q-901",
+    "customerId": "CUS-9001",
+    "status": "Received",
+    "priority": "Normal",
+    "orderDate": "2026-12-20",
+    "requestedPickupDate": "2026-12-27",
+    "items": [
+      {
+        "itemId": "GARMENT-9001",
+        "category": "Polo",
+        "quantity": 1,
+        "unitPrice": 800
+      }
+    ]
+  },
+  "payment": {
+    "receiptNumber": "RCPT-9001",
+    "orderId": "BT-9001",
+    "amountCents": 20000,
+    "paymentMethod": "Cash",
+    "paymentType": "Down Payment",
+    "synthetic": true
+  }
+}
