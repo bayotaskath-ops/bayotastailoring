@@ -1,8 +1,8 @@
-# Bayota's Tailoring Shop Management System (TSMS)
+# Bayotas Tailoring Shop Management System (TSMS)
 
 ## Project Overview
 
-Bayota's Tailoring Shop Management System (TSMS) is a digital system designed to help a small tailoring business organize customer records, body measurements, clothing orders, and order information.
+Bayotas Tailoring Shop Management System (TSMS) is a digital system designed to help a small tailoring business organize customer records, body measurements, clothing orders, and order information.
 
 The project includes an existing React/Vite frontend and a separate capstone MVP being developed using React, Express, and Supabase.
 
