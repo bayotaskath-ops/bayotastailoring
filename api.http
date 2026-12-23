@@ -1,39 +1,39 @@
-# Bayotas TSMS API test placeholders
-# No live Express/Supabase API is configured in this repository.
-# Replace host values only after a backend is implemented and approved.
-# Separate capstone API planning: ../capstone/api.http
+# Bayotas Tailoring Shop Management System (TSMS)
+# Root API reference
+#
+# The existing root client does not currently have an integrated API.
+# The capstone API is maintained separately in capstone/api.http.
+#
+# Do not treat these requests as implemented or verified.
 
 @host = http://localhost:3000
 
-### Health check — not implemented or verified
+### Existing Express server health check
+# Implemented in the capstone server.
+# Verified locally.
 GET {{host}}/api/health
 
-### Customers — not implemented or verified
-GET {{host}}/api/customers
 
-### Customer detail — not implemented or verified
-GET {{host}}/api/customers/CUS-9001
-
-### Orders — not implemented or verified
-GET {{host}}/api/orders
-
-### Create synthetic order — not implemented or verified
-POST {{host}}/api/orders
-Content-Type: application/json
-
-{
-  "customerId": "CUS-9001",
-  "priority": "Normal",
-  "orderDate": "2026-12-20",
-  "requestedPickupDate": "2026-12-27",
-  "items": [
-    {
-      "category": "Polo",
-      "quantity": 1,
-      "unitPrice": 800
-    }
-  ]
-}
-
-### Payments — not implemented or verified
-GET {{host}}/api/orders/BT-9001/payments
+### Capstone API reference
+# The following approved route patterns are planned for the capstone.
+# They must be tested in capstone/api.http after implementation.
+#
+# GET /api/orders
+# GET /api/orders/:id
+# POST /api/orders
+# PUT /api/orders/:id
+#
+# POST actions:
+# - create
+# - suggest-category
+#
+# Order search:
+# GET /api/orders?q=search-term
+#
+# Database tables:
+# - customers
+# - orders
+# - order_items
+#
+# API implementation and test results:
+# See capstone/api.http.
